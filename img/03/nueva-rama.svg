@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="200"
+     viewBox="0 0 520 200" role="img">
+  <defs>
+    <marker id="arrow" markerUnits="strokeWidth" markerWidth="8" markerHeight="7"
+            refX="7" refY="3.5" orient="auto">
+      <path d="M 0 0 L 8 3.5 L 0 7 Z" fill="#2c3e50"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="80" cy="70" r="22" fill="#1f4e79" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="220" cy="70" r="22" fill="#4f81bd" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="360" cy="70" r="22" fill="#8fb3d9" stroke="#2c3e50" stroke-width="1.8"/>
+  <line x1="103" y1="70" x2="196" y2="70" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="243" y1="70" x2="336" y2="70" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <rect x="396" y="62" width="34" height="16" fill="#1f4e79" stroke="#2c3e50" stroke-width="1.2" rx="8" ry="8"/>
+  <line x1="382" y1="70" x2="396" y2="70" stroke="#2c3e50" stroke-width="2" stroke-linecap="round"/>
+  <rect x="343" y="106" width="34" height="16" fill="#d68910" stroke="#2c3e50" stroke-width="1.2" rx="8" ry="8"/>
+  <line x1="360" y1="92" x2="360" y2="106" stroke="#2c3e50" stroke-width="2" stroke-linecap="round"/>
+</svg>

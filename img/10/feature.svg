@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300"
+     viewBox="0 0 860 300" role="img">
+  <defs>
+    <marker id="arrow" markerUnits="strokeWidth" markerWidth="8" markerHeight="7"
+            refX="7" refY="3.5" orient="auto">
+      <path d="M 0 0 L 8 3.5 L 0 7 Z" fill="#2c3e50"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="60" cy="150" r="18" fill="#5dade2" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="140" cy="150" r="18" fill="#aed6f1" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="220" cy="150" r="18" fill="#5dade2" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="300" cy="150" r="18" fill="#2c3e80" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="380" cy="150" r="18" fill="#5dade2" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="500" cy="150" r="18" fill="#6c5ce7" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="580" cy="150" r="18" fill="#6c5ce7" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="700" cy="150" r="18" fill="#8b1e3f" stroke="#2c3e50" stroke-width="1.8"/>
+  <line x1="83" y1="150" x2="116" y2="150" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="163" y1="150" x2="196" y2="150" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="243" y1="150" x2="276" y2="150" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="323" y1="150" x2="356" y2="150" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="403" y1="150" x2="476" y2="150" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="523" y1="150" x2="556" y2="150" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="603" y1="150" x2="676" y2="150" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <circle cx="140" cy="50" r="18" fill="#7f8c8d" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="220" cy="50" r="18" fill="#7f8c8d" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="300" cy="50" r="18" fill="#7f8c8d" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="380" cy="50" r="18" fill="#7f8c8d" stroke="#2c3e50" stroke-width="1.8"/>
+  <line x1="140" y1="131" x2="140" y2="69" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <line x1="163" y1="50" x2="196" y2="50" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="243" y1="50" x2="276" y2="50" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="323" y1="50" x2="356" y2="50" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="394.6" y1="62.16" x2="485.4" y2="137.84" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <circle cx="300" cy="250" r="18" fill="#e74c3c" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="420" cy="250" r="18" fill="#e74c3c" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="500" cy="250" r="18" fill="#e74c3c" stroke="#2c3e50" stroke-width="1.8"/>
+  <circle cx="580" cy="250" r="18" fill="#e74c3c" stroke="#2c3e50" stroke-width="1.8"/>
+  <line x1="300" y1="169" x2="300" y2="231" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <line x1="323" y1="250" x2="396" y2="250" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="443" y1="250" x2="476" y2="250" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="523" y1="250" x2="556" y2="250" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <line x1="594.6" y1="237.84" x2="685.4" y2="162.16" stroke="#2c3e50" stroke-width="2" stroke-linecap="butt" marker-end="url(#arrow)"/>
+  <rect x="736" y="142" width="34" height="16" fill="#1f4e79" stroke="#2c3e50" stroke-width="1.2" rx="8" ry="8"/>
+  <line x1="722" y1="150" x2="736" y2="150" stroke="#2c3e50" stroke-width="2" stroke-linecap="round"/>
+</svg>
