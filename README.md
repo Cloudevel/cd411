@@ -19,11 +19,13 @@ Curso introductorio de *Git* desarrollado por [Cloudevel®](https://cloudevel.co
 | `04` | Referencias |
 | `05` | Gestión de *tags* |
 | `06` | Gestión del contexto de trabajo (*stash* y *worktree*) |
-| `07` | Conflictos y correcciones |
-| `08` | GitHub |
-| `09` | Repositorios remotos |
+| `07` | Conflictos, correcciones y `rebase` |
+| `08` | GitHub, *forks* y *pull requests* |
+| `09` | Repositorios remotos (*HTTPS*, *SSH* y remoto local) |
 | `10` | Herramientas avanzadas (*bisect* y *submodule*) |
 | `11` | Flujos de trabajo |
+
+Cada *notebook* incluye un ejercicio con una celda **Comprueba tu resultado**. Las soluciones están en [`soluciones/`](soluciones/).
 
 ## Requisitos
 
@@ -53,4 +55,4 @@ jupyter lab
 
 Esta obra está bajo una [Licencia Creative Commons Atribución 4.0 Internacional](http://creativecommons.org/licenses/by/4.0/).
 
-&copy; José Luis Chiquete Valdivieso. 2017-2026.
+&copy; José Luis Chiquete Valdivieso. 2017-2027.
