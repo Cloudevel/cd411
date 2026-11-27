@@ -34,14 +34,24 @@ Cada *notebook* incluye un ejercicio con una celda **Comprueba tu resultado**. L
 
 ## Ejecución
 
+El entorno de trabajo es **GitHub Codespaces** o un [contenedor de desarrollo](https://containers.dev/) de *Visual Studio Code*. *Jupyter* corre dentro del contenedor. No se usa una máquina virtual.
+
 ### En GitHub Codespaces (recomendado)
 
-Haz clic en el botón **Open in GitHub Codespaces**. El entorno se configura automáticamente con Jupyter Lab y el kernel de bash.
+Haz clic en el botón **Open in GitHub Codespaces**. El entorno se configura automáticamente con *Jupyter Lab*, el kernel de *bash* y las herramientas de *Git* que usa el curso.
 
-### En local
+Abre los cuadernos con la extensión de *Jupyter* del editor, o arranca `jupyter lab` dentro del contenedor y usa el puerto reenviado. No hace falta un *token* en el repositorio ni arrancar el servidor como *root*.
+
+### En Visual Studio Code (Dev Containers)
+
+Clona el repositorio, ábrelo en *Visual Studio Code* y elige **Reopen in Container**.
+
+### Con pip (opcional)
+
+Si prefieres un entorno local, instala las dependencias fijadas. También necesitas *Git* 2.x, `unzip`, `tree` y *coreutils* (`realpath`):
 
 ```bash
-pip install jupyterlab bash_kernel
+pip install -r requirements.txt
 python -m bash_kernel.install
 jupyter lab
 ```

@@ -1,19 +1,27 @@
 {
-    "name": "cd411 - Introducción a Git",
-    "image": "mcr.microsoft.com/devcontainers/python:3.11",
-    "postCreateCommand": "pip install --quiet jupyterlab bash_kernel && python -m bash_kernel.install",
-    "forwardPorts": [8888],
-    "portsAttributes": {
-        "8888": {
-            "label": "Jupyter Lab",
-            "onAutoForward": "openPreview"
-        }
-    },
-    "customizations": {
-        "vscode": {
-            "extensions": [
-                "ms-toolsai.jupyter"
-            ]
-        }
+  "name": "cd411 · Introducción a Git (Cloudevel)",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.11-bookworm",
+  "postCreateCommand": "sudo python -m pip install --upgrade pip && sudo python -m pip install --no-cache-dir -r requirements.txt && sudo python -m bash_kernel.install --sys-prefix",
+  "forwardPorts": [8888],
+  "portsAttributes": {
+    "8888": {
+      "label": "Jupyter Lab",
+      "onAutoForward": "notify"
     }
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "jupyter.notebookFileRoot": "${workspaceFolder}"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-toolsai.jupyter",
+        "ms-toolsai.jupyter-keymap",
+        "ms-toolsai.jupyter-renderers"
+      ]
+    }
+  }
 }

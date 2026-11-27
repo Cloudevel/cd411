@@ -1,0 +1,72 @@
+# Ejecuta los 24 cuadernos (soluciones 00–11 y luego los de alumno)
+# con nbclient, kernel bash y allow_errors=False.
+# También regenera las figuras SVG y comprueba que coinciden con img/.
+name: Cuadernos
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cuadernos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GIT_PAGER: cat
+      GIT_TERMINAL_PROMPT: "0"
+      GIT_EDITOR: "true"
+      LANG: C.UTF-8
+      GIT_AUTHOR_NAME: Ana Ruiz
+      GIT_AUTHOR_EMAIL: ana.ruiz@example.com
+      GIT_COMMITTER_NAME: Ana Ruiz
+      GIT_COMMITTER_EMAIL: ana.ruiz@example.com
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Instalar unzip y tree
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends unzip tree
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias y el kernel de bash
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          python -m bash_kernel.install --sys-prefix
+
+      - name: Ejecutar cuadernos
+        env:
+          HOME: ${{ runner.temp }}/home-cd411
+        run: |
+          mkdir -p "$HOME"
+          python .github/scripts/ejecutar_cuadernos.py
+
+  figuras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Regenerar figuras y comprobar que no cambian
+        run: |
+          python3 img/_fuentes/generar_figuras.py
+          git diff --exit-code -- img/
